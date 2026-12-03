@@ -1,52 +1,44 @@
 # CyberNord
 
-Nord Polar Night under a void-black base, with one electric cyan accent family.
+**Void-black, polar blue, and electric cyan.** A Nord-inspired theme family by Nick Kronner, with shared color tokens and ports for desktop tools.
 
-This is the public specification and a first set of ports. It is early: tokens are stable enough to use, several ports are stubs, and more apps will land over time.
+![CyberNord Polar wallpaper: a neon city across a dark lake from snowy mountains](wallpapers/CyberNord-Polar-Unbranded.png)
 
-## Palette
+*Polar City, unbranded wallpaper edition. This is wallpaper artwork, not a desktop screenshot.*
 
-| Role | Hex | Notes |
-| :--- | :--- | :--- |
-| Cyan glow | `#00e5ff` | Cursor, active, primary accent |
-| Cyan mid | `#00b4d8` | Hover, secondary |
-| Cyan deep | `#0077b6` | Selection, borders |
-| Cyan light | `#48cae4` | Tags, inactive selection |
-| Background | `#0d1117` | Window / void |
-| Surface | `#2e3440` | Nord0 — sidebars, cards |
-| Muted | `#4c566a` | Nord3 — comments, borders |
-| Foreground | `#d8dee9` | Nord4 — body text |
-| Bright FG | `#eceff4` | Nord6 — headings |
-| Red / green / yellow / purple | Nord aurora | Errors, success, warn, magenta |
+## Start here
 
-Canonical files: `tokens/cybernord.css`, `tokens/cybernord.json`.
+| I want to… | Go here |
+| --- | --- |
+| Use the palette in a project | [Color tokens](tokens/) · [CSS](tokens/cybernord.css) · [JSON](tokens/cybernord.json) |
+| Try the CyberNord theme in Omarchy | [Omarchy preview and manual install](ports/omarchy/cybernord/) |
+| Browse the existing app ports | [Port directory](ports/) |
+| Build or verify a port | [Porting and release guide](docs/PORTING.md) |
 
-## Ports
+## The family
 
-| Target | Path | Status |
-| :--- | :--- | :--- |
-| CSS variables | `tokens/cybernord.css` | Ready |
-| JSON / SCSS / Tailwind v3 | `tokens/` | Ready |
-| 16-color ANSI | `tokens/ansi-16.txt` | Ready |
-| Obsidian (Shiba Inu overlay + Style Settings) | `ports/obsidian/` | Usable |
-| Ghostty | `ports/ghostty/CyberNord` | Usable |
-| Alacritty | `ports/alacritty/cybernord.toml` | Usable |
-| VS Code | `ports/vscode/` | Stub (bg / fg / cursor only) |
-| Chromium (Chrome / Brave / Edge) | `ports/chromium/` | Usable (unpacked theme) |
-| Grok Build TUI | `ports/grok-build/` | Usable (`theme = "terminal"` + emulator palette) |
-| Waybar | `ports/waybar/` | Usable (stylesheet only) |
-| Dolphin | `ports/dolphin/` | Usable on Plasma; zebra-stripe bug on Sway |
-| Thunar | `ports/thunar/` | Usable (GTK3 overlay; Sway GUI file manager) |
-| File-manager icons | `ports/icons/CyberNord/` | Usable (Breeze-inheriting overlay) |
-| Wallpapers | `wallpapers/` | Ready |
+| Variant | Direction | Status |
+| --- | --- | --- |
+| **CyberNord** | Dark graphite, cold blue surfaces, cyan focus | Core palette, existing ports, and an Omarchy preview |
+| **Daybreak** | Light variant | Separate packages planned |
+| **Polar** | Violet and mint accents | Wallpaper preview here; separate theme packages planned |
 
-### Obsidian
+The standalone Obsidian community-theme candidate is in development. The [original Obsidian overlay](ports/obsidian/) in this repository is a separate, earlier port for Shiba Inu.
 
-Requires [Shiba Inu](https://github.com/solderneer/shiba-inu-obsidian) and [Style Settings](https://github.com/mgmeyers/obsidian-style-settings).
+## Core palette
 
-1. Copy `ports/obsidian/cybernord-shiba-overlay.css` into the vault `snippets` folder and enable it.
-2. Optionally import `ports/obsidian/obsidian-style-settings-cybernord.json` via Style Settings.
+| Role | Hex |
+| --- | --- |
+| Background | `#0D1117` |
+| Surface | `#2E3440` |
+| Foreground | `#D8DEE9` |
+| Focus | `#00E5FF` |
+| Selection accent | `#0077B6` |
 
-## License
+## Existing ports
 
-MIT. See `LICENSE`.
+[Ghostty](ports/ghostty/) · [Alacritty](ports/alacritty/) · [Chromium](ports/chromium/) · [Grok Build](ports/grok-build/) · [Waybar](ports/waybar/) · [Thunar](ports/thunar/) · [Dolphin](ports/dolphin/) · [file-manager icons](ports/icons/) · [VS Code starter](ports/vscode/)
+
+These ports don’t all have the same level of coverage. Check the target’s files and instructions before installing. The icon overlay is not a complete cross-platform icon pack.
+
+[License](LICENSE) · [Porting and release conventions](docs/PORTING.md)

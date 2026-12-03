@@ -1,0 +1,37 @@
+# CyberNord’s original cyan and Polar palette, adapted for Omarchy.
+mode = "dark"
+
+accent = "#00e5ff"
+selection = "#254556"
+selection_background = "#254556"
+selection_foreground = "#eceff4"
+muted = "#7787a0"
+
+background = "#0d1117"
+dark_background = "#0a0e14"
+darker_background = "#070b10"
+lighter_background = "#2e3440"
+
+foreground = "#d8dee9"
+dark_foreground = "#93a3b9"
+light_foreground = "#e5e9f0"
+bright_foreground = "#eceff4"
+
+red = "#bf616a"
+yellow = "#ebcb8b"
+orange = "#d08770"
+green = "#a3be8c"
+cyan = "#48cae4"
+blue = "#00b4d8"
+magenta = "#b48ead"
+brown = "#9b776a"
+
+bright_red = "#e0818c"
+bright_yellow = "#f2d9a5"
+bright_green = "#bdd4a9"
+bright_cyan = "#80ddeb"
+bright_blue = "#00e5ff"
+bright_magenta = "#cda8c6"
+
+hyprland_active_border = "accent #0077b6 38deg"
+hyprland_inactive_border = "#4c566a"
